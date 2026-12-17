@@ -42,6 +42,24 @@
   color: rgb(206, 206, 206);
 }
 
+#voice-btn {
+  border: 0;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  padding: 0px;
+}
+
+#voice-btn.listening {
+  color: #ffdddd;
+}
+
+.voice-status {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+}
+
 .info-wrapper {
   display: flex;
   flex-direction: column;

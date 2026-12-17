@@ -18,13 +18,23 @@
       <div class="main-section">
         <div class="search-bar">
           <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
           <input
             type="text"
             name="search-city"
             id="search-input"
             placeholder="Tìm kiếm thành phố..."
           />
+
+          <button id="voice-btn" type="button" title="Tìm kiếm bằng giọng nói">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
         </div>
+
+        <p id="voice-status" class="voice-status">
+          Nhấn micro và nói tên thành phố
+        </p>
+
         <div class="info-wrapper">
           <p class="city-name">Hồ Chí Minh</p>
           <p class="weather-state">mây thưa</p>
